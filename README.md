@@ -1,11 +1,5 @@
-# <a href="https://demos.wrappixel.com/free-admin-templates/bootstrap/nice-bootstrap-free/html/index.html">Nice Admin Free</a>
+# <a href="https://wrappixel.com/templates/materialm-free-bootstrap-admin">Nice Admin Free</a>
 Nice Bootstrap Admin Dashboard
-
-<!-- Main image of Template -->
-<a target="_blank" href="https://www.wrappixel.com/templates/niceadmin-lite/">
-  <img src="https://www.wrappixel.com/wp-content/uploads/edd/2020/04/nice-bootstrap-admin-lite-y.jpg" />
-</a>
-
 
 # Compare with Premium Version 🌓
 
@@ -19,18 +13,18 @@ Nice Bootstrap Admin Dashboard
 <tbody>
 <tr>
   <td>
-    <a href="https://demos.wrappixel.com/free-admin-templates/bootstrap/nice-bootstrap-free/html/index.html">Live Preview</a>
+    <a href="https://bootstrapdemos.wrappixel.com/MaterialM-free/src/html/index.html">Live Preview</a>
   </td>
   <td>
-  <a href="https://demos.wrappixel.com/premium-admin-templates/bootstrap/nice-bootstrap/package/html/ltr/index.html">Live Preview</a>
+  <a href="https://materialm-react-tailwind-main.netlify.app">Live Preview</a>
   </td>
 </tr>
 <tr>
   <td>
-      <a href="https://www.wrappixel.com/templates/niceadmin-lite/">Download Now</a>
+      <a href="https://wrappixel.com/templates/niceadmin-lite"><b>Download Now</b></a>
   </td>
   <td>
-    <a href="https://www.wrappixel.com/templates/niceadmin/">Purchase Now</a>
+    <a href="https://wrappixel.com/templates/niceadmin"><b>Purchase Now</b></a>
   </td>
 </tr>
 <tr>
@@ -134,12 +128,12 @@ Nice Bootstrap Admin Dashboard
 
 # Upgrade to Premium version
 
-<a target="_blank" href="https://www.wrappixel.com/templates/niceadmin/">
+<a target="_blank" href="https://wrappixel.com/templates/niceadmin">
   <img src="https://www.wrappixel.com/wp-content/uploads/edd/2020/04/nice-bootstrap-admin-template-y.jpg" alt="">
 </a>
 <p>
   Checkout our premium version of Nice Bootstrap Admin Dashboard Template for lots more features and ready to use page templates.<br>
-  <a href="https://demos.wrappixel.com/premium-admin-templates/bootstrap/nice-bootstrap/package/html/ltr/index.html">Check Live Preview</a> | <a href="https://www.wrappixel.com/templates/niceadmin/">Download</a>
+  <a href="https://materialm-react-tailwind-main.netlify.app/">Check Live Preview</a> | <a href="https://wrappixel.com/templates/niceadmin"><b>Download</b></a>
 </p>
 
 <!-- Versions of Template -->
@@ -153,7 +147,7 @@ Nice Bootstrap Admin Dashboard
 <tbody>
 <tr>
 <td>
-  <a href="https://www.wrappixel.com/templates/niceadmin-angular/" width="150px">
+  <a href="https://wrappixel.com/templates/niceadmin-angular" width="150px">
     <img src="https://www.wrappixel.com/wp-content/uploads/edd/2020/04/nice-angular-admin-y.jpg" alt="" style="max-width:150px;">
   </a>
 </td>
@@ -169,17 +163,17 @@ Nice Bootstrap Admin Dashboard
 
 <!-- Useful Links of Template -->
 # Useful Links
-- <p><a href="https://www.wrappixel.com/">Admin Theme</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro/">Bootstrap Themes</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-lite/">Free Bootstrap Admin Templates</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-react-redux-admin/">React Bootstrap Template</a> from Wrappixel</p>
-- <p><a href="https://www.wrappixel.com/templates/materialpro-vuetify-admin/">Vuejs Templates</a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com"><b>Admin Theme</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro"><b>Bootstrap Themes</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-lite"><b>Free Bootstrap Admin Templates</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-react-redux-admin"><b>React Bootstrap Template</b></a> from Wrappixel</p>
+- <p><a href="https://wrappixel.com/templates/materialpro-vuetify-admin"><b>Vuejs Templates</b></a> from Wrappixel</p>
 
 
 <!-- Licensing of Template -->
 # Licensing
-- <p>Copyright 2024 Wrappixel <a href="https://www.wrappixel.com/">https://wrappixel.com/</a></p>
-- <p>Licensed under MIT <a href="https://www.wrappixel.com/license/">https://wrappixel.com/license/</a></p>
+- <p>Copyright 2024 Wrappixel <a href="https://wrappixel.com"><b>https://wrappixel.com</b></a></p>
+- <p>Licensed under MIT <a href="https://wrappixel.com/license"><b>https://wrappixel.com/license</b></a></p>
 
 
 <!-- Social Media of Adminmart -->
@@ -191,6 +185,3 @@ Nice Bootstrap Admin Dashboard
 - <p>Medium: <a href="https://medium.com/wrappixel">https://medium.com/wrappixel</a></p>
 - <p>Discord: <a href="https://discord.com/invite/eMzE8F6Wqs">https://discord.com/invite/eMzE8F6Wqs</a></p>
 - <p>Youtube: <a href="https://www.youtube.com/channel/UCdFDlrhIchtxF8EmxejUPGQ">https://www.youtube.com/channel/UCdFDlrhIchtxF8EmxejUPGQ</a></p>
-
-
-
